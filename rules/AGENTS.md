@@ -1,6 +1,6 @@
 # Performance Marketing Operating System (Global Rules)
 
-This workspace is configured with the **Performance Marketing Operating System**, integrating the open-source [digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) framework, 24 specialized marketing subagents, 25 operational playbooks, 28 workflow SOPs, and 110 automation scripts.
+This workspace is configured with the **Performance Marketing Operating System**, integrating the open-source [digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) framework, 25 specialized marketing subagents, 22 consolidated operational playbooks, and unified modern skills.
 
 ## 1. Master Project Workspace Hierarchy & Output Routing
 Always route all data reading, script execution, audits, and report generation into one of the three primary project directories:
@@ -38,3 +38,9 @@ Delegations are automatically handled via dedicated specialist subagents:
 - `analytics_analyst`: Attribution, reporting, and incrementality.
 - `brand_guardian`: Compliance, C2PA, and EU AI Act Article 50.
 - `local_coder`: Fast offline code generation via local `qwen2.5-coder:1.5b`.
+
+## Quality, Reconciliation & Windows Execution Gates
+1. **Cross-Format Numerical Parity**: For any multi-file deliverable (PDF + DOCX + XLSX + MD/HTML), run an automated check ensuring KPIs, totals, YoY %, Gross vs. Net revenue definitions, and claims match 100% across all formats (zero leftover draft numbers).
+2. **Publishing & Deployment Verification**: Never publish WordPress articles without a verified `featured_media > 0` and clean HTML formatting (`scripts/verify_blog_lines.py`); after web/portfolio deploys (GitHub Pages / cPanel), verify the live URL and index page reflect updates.
+3. **Outbound Email Hygiene**: Validate email syntax/domains (`no .com1`, truncated TLDs) before exporting/sending outreach lists.
+4. **Windows PowerShell 5.1 Hygiene**: Avoid complex nested quotes in `python -c "..."` (use temporary `.py` scripts in `scratch/` and delete after); set `$env:PYTHONIOENCODING="utf-8"` for Unicode/`₹` prints; check open ports before starting servers; run non-interactive git pushes in `C:\Users\test\.gemini\antigravity\scratch\antigravity-performance-marketing` with `$env:GIT_TERMINAL_PROMPT="0"` (`Personal` has an empty orphan `.git` without remote — do not run `git log`/`git push` there).

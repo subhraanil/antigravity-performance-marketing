@@ -275,3 +275,4 @@ Before presenting the proposal to the client or sales team, verify:
 - [ ] Standard TechnoExponent T&Cs, billing rules, and discontinuation terms included.
 - [ ] Responsive UI verified on mobile, tablet, and desktop viewports.
 - [ ] "Download PDF" print test conducted to ensure zero awkward page breaks.
+- [ ] **Cross-Format Reconciliation Verified:** Every metric, total, percentage, and Gross vs. Net definition matches 100% across DOCX, PDF, XLSX, HTML, and Markdown summaries (no stale numbers from prior drafts).

@@ -15,7 +15,7 @@ def verify_no_newlines():
             
         file_issues = 0
         for tag in tags:
-            pattern = f'<{tag}[^>]*>(.*?)<\/{tag}>'
+            pattern = rf'<{tag}[^>]*>(.*?)</{tag}>'
             matches = re.findall(pattern, content, re.DOTALL)
             for match in matches:
                 if '\n' in match:

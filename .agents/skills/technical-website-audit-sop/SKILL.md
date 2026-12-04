@@ -249,3 +249,4 @@ Before delivering the audit reports to the client or account lead, verify:
 - [ ] **File Parity:** Both `.docx` and `.pdf` versions exist in the output directory, have identical content, and render with intact formatting.
 - [ ] **Page Numbering:** The PDF correctly shows page numbers (`Page X`) and clean margins without text overlapping table boundaries.
 - [ ] **Links Function:** All links to files in markdown summaries use clickable `file://` hyperlinks for easy client access.
+- [ ] **Cross-Format Reconciliation Verified:** Every metric, total, percentage, and Gross vs. Net definition matches 100% across DOCX, PDF, XLSX, HTML, and Markdown summaries (no stale numbers from prior drafts).

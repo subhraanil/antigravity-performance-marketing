@@ -1,4 +1,4 @@
-﻿import openpyxl
+import openpyxl
 import pandas as pd
 
 f1 = r'c:\Users\test\Videos\Office\data\IAOL\Ad report (2).xlsx'

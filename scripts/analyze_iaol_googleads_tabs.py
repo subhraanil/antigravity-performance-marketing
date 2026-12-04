@@ -1,4 +1,4 @@
-﻿import openpyxl
+import openpyxl
 import pandas as pd
 import numpy as np
 

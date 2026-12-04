@@ -49,7 +49,7 @@ To eliminate the need for repeated manual logins and prevent security verificati
 1. **Prerequisites Check:** Ensure `playwright` is installed.
 2. **Execute Automation:**
    ```powershell
-   python tools/linkedin/linkedin_leads.py
+   python scripts/linkedin_leads.py
    ```
 3. **HTML Deliverable:** Inspect `linkedin_report.html` to review discovered lead cards, post snippets, and generated draft messages.
 4. **Manual Sign-Off:** Review and approve outreach messages manually before dispatching to maintain human relationship authenticity.

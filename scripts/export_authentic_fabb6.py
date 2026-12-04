@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 import os
 
 base_dir = r'c:\Users\test\Videos\Office\data\favb6 search console data'

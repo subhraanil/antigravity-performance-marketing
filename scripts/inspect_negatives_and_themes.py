@@ -1,4 +1,4 @@
-﻿import openpyxl
+import openpyxl
 import pandas as pd
 import sys
 sys.stdout.reconfigure(encoding='utf-8')

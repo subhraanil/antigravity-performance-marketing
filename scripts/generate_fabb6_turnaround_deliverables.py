@@ -75,11 +75,11 @@ The following table provides the authentic, reconciled performance data across S
 | **Jun 2026** | 12,877 | ₹1,03,89,397 | ₹83,97,880 | ₹42,86,498 | 6,851 | ₹625.67 | 1.96x | 24.3% |
 | **Jul 2026** | 13,420 | ₹1,03,64,270 | ₹78,45,258 | ₹43,62,222 | 8,313 | ₹524.75 | 1.80x | 27.6% |
 | **Aug 2026** | 11,069 | ₹95,64,391 | ₹74,76,300 | ₹82,75,293 | 10,189 | ₹812.16 | 0.90x | 27.7% |
-| **Sep 2026 (Competitor)** | **3,112** | **₹36,01,597** | **₹28,49,666** | **₹6,27,053** | **801** | **₹782.84** | **4.54x\*** | **51.8%** |
+| **Sep 2026 (Competitor)** | **3,112** | **₹36,01,597** | **₹28,49,666** | **₹6,27,053** | **801** | **₹782.84** | **4.54x\\*** | **51.8%** |
 | **Oct 2026 (Competitor)** | **9,143** | **₹1,05,66,667** | **₹90,99,142** | **₹42,46,579** | **7,298** | **₹581.84** | **2.14x** | **35.2%** |
 | **Nov 2026 (Till 18th)** | **4,638** | **₹53,17,824** | **₹42,00,383** | **₹19,09,346** | **4,310** | **₹443.00** | **2.20x** | **36.7%** |
 
-*\*Note on September ROAS: In September, the artificial 4.54x ROAS on Shopify net sales was caused entirely by existing customer re-orders (51.8% returning customer rate). Paid ad spend was slashed by 92%, paid orders collapsed to just 801, and the store survived almost exclusively on FABB6's past customer equity.*
+*\\*Note on September ROAS: In September, the artificial 4.54x ROAS on Shopify net sales was caused entirely by existing customer re-orders (51.8% returning customer rate). Paid ad spend was slashed by 92%, paid orders collapsed to just 801, and the store survived almost exclusively on FABB6's past customer equity.*
 
 ---
 

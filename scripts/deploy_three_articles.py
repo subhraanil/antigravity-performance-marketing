@@ -706,7 +706,7 @@ if __name__ == "__main__":
 
 <h2>2. The Cannibalization Delta Formula</h2>
 <p>
-  To quantify the true traffic and revenue impact of Google AI Overviews across your target query portfolio, calculate the <strong>Cannibalization Delta</strong> ($\Delta \text{CTR}_{q}$):
+  To quantify the true traffic and revenue impact of Google AI Overviews across your target query portfolio, calculate the <strong>Cannibalization Delta</strong> ($\\Delta \\text{CTR}_{q}$):
 </p>
 <div class="p-4 my-4 rounded-xl bg-gray-50 border border-gray-200 text-center font-mono text-sm text-[#062649]">
   ΔCTR_q = CTR_Observed - CTR_Historical_Baseline

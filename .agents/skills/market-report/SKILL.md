@@ -6,7 +6,7 @@ description: >-
 
 1. Run the data fetch and analytical report generation script.
 // turbo
-2. Run the command: `python fetch_and_report.py`
+2. Run the command: `python scripts/fetch_and_report.py`
 3. The report will be generated as `market_report.html` in the root directory.
 4. Open the `market_report.html` file in your browser.
 5. **Interactive features**: 

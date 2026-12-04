@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 
 f = r'c:\Users\test\Videos\Office\data\IAOL\Search terms report.xlsx'
 df = pd.read_excel(f, skiprows=2)

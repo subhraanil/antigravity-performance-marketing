@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 import numpy as np
 
 f = r'c:\Users\test\Videos\Office\data\IAOL\Search terms report.xlsx'

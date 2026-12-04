@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 
 f14 = r'c:\Users\test\Videos\Office\data\IAOL\Search terms report - last 14 days.xlsx'
 df14 = pd.read_excel(f14, skiprows=2)

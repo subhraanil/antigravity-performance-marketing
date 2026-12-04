@@ -59,11 +59,11 @@ antigravity-performance-marketing/
 │   ├── attribution_modeling_and_mmm.md      # Post-cookie attribution, Google Meridian MMM, Geo-lift
 │   ├── retention_and_email_playbook.md      # 6 core lifecycle flows, RFM segmentation, churn signals
 │   ├── google_shopping_and_gmc_feed_playbook.md   # GMC TSV/CSV feed specs, variants, custom labels
-│   ├── search_terms_audit_and_query_mining.md     # 4-tier query classification, negative lists
-│   ├── technical_seo_and_screaming_frog_remediation.md # Crawl defect fixes, canonicals, IndexNow API
+│   ├── google_ads_playbook.md     # 4-tier query classification, negative lists
+│   ├── technical_seo_and_website_audit_playbook.md # Crawl defect fixes, canonicals, IndexNow API
 │   ├── advanced_schema_entity_templates.md        # JSON-LD entity graph templates (Org, Product, FAQ)
 │   ├── webinar_funnel_and_lead_generation_playbook.md # Automated webinars, WhatsApp/Email nurture, CAC-to-LTV
-│   ├── meta_ads_mcp_forensic_audit_and_optimization_playbook.md # Meta Ads MCP tool taxonomy, 5-phase forensic audit
+│   ├── meta_ads_playbook.md # Meta Ads MCP tool taxonomy, 5-phase forensic audit
 │   ├── ecommerce_order_and_sku_forensics_playbook.md # Net cash reconciliation, SKU margins, postcode density
 │   └── digital_publishing_and_programmatic_growth_playbook.md # Programmatic yield, Discover spikes, Core Web Vitals
 ├── rules/                            # Workspace & Global Rules
@@ -102,14 +102,14 @@ antigravity-performance-marketing/
 │   ├── weekly_performance_report_template.md     # Pacing scorecard and creative winners
 │   ├── seo_technical_audit_template.md          # Technical SEO & Google AI Mode checklist
 │   └── meta_ads_launch_brief_template.md        # 3x3 Hook-Hold-Offer launch brief
-├── workflows/                        # Standard Operating Procedures
-│   ├── engagement-12-part.md         # Canonical 12-Part Strategy Flow
-│   ├── campaign-launch.md            # Zero-defect pre-flight launch checklist
-│   ├── meta-ads-mcp-audit.md         # Automated Meta Ads MCP multi-dimensional audit SOP
-│   ├── aeo-geo-audit.md              # 5-phase generative AI search visibility audit
-│   ├── competitor-sweep.md           # Competitor Ad Library, creative reverse-engineering
-│   ├── client-onboarding.md          # 5-stage agency client onboarding runbook
-│   └── continuous-improvement-loop.md# Quarterly MER review and channel rebalancing
+├── .agents/skills/                        # Standard Operating Procedures
+│   ├── engagement-12-part/SKILL.md         # Canonical 12-Part Strategy Flow
+│   ├── campaign-launch/SKILL.md            # Zero-defect pre-flight launch checklist
+│   ├── meta-ads-mcp-audit/SKILL.md         # Automated Meta Ads MCP multi-dimensional audit SOP
+│   ├── seo-geo-audit/SKILL.md              # 5-phase generative AI search visibility audit
+│   ├── competitor-sweep/SKILL.md           # Competitor Ad Library, creative reverse-engineering
+│   ├── client-onboarding/SKILL.md          # 5-stage agency client onboarding runbook
+│   └── continuous-improvement-loop/SKILL.md# Quarterly MER review and channel rebalancing
 ├── scripts/                          # Automated Installers & CLI Utilities
 │   ├── install.ps1                   # Windows installer
 │   ├── install.sh                    # Unix/Linux/macOS installer

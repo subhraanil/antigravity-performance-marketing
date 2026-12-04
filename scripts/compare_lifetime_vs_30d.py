@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 
 f_all = r"c:\Users\test\Videos\Office\data\IAOL\IAOL - Target Keywords All time.xlsx"
 f_30d = r"c:\Users\test\Videos\Office\data\IAOL\Target Keywords last 30 days.xlsx"

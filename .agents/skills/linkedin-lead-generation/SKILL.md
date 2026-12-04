@@ -22,7 +22,7 @@ This workflow automates the process of checking your LinkedIn for invitations, s
 
 1. **Run the Automation Scout**:
    ```powershell
-   python linkedin_leads.py
+   python scripts/linkedin_leads.py
    ```
 
 2. **First-Time Authentication**:

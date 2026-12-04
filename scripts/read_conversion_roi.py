@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 
 f_roi = r'C:\Users\test\Videos\Office\data\IAOL\October\Conversion_ROI (1).xlsx'
 

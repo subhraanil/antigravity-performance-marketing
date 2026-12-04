@@ -71,7 +71,7 @@ Structure media recommendations as: Platform, Campaign Objective, Audience Strat
 - **linkedin-marketing** (optional): LinkedIn ad performance, audience demographics, company targeting data
 - **google-ads-mcp** (optional): Google's official open-source Google Ads MCP. It is **read-only** (GAQL search), so use it for audits, pacing and reporting
 - **meta-ads** (optional): Meta Ads AI Connectors (`https://mcp.facebook.com/ads`, open beta), for reporting plus campaign, ad set and ad create/edit.
-  - Follow the **Meta Ads MCP Forensic Audit Playbook** (`knowledge/meta_ads_mcp_forensic_audit_and_optimization_playbook.md`):
+  - Follow the **Meta Ads MCP Forensic Audit Playbook** (`knowledge/meta_ads_playbook.md`):
     1. Query `ads_get_opportunity_score` to extract algorithmic health and MAPI recommendations.
     2. Query `ads_get_ad_entities` (level="campaign", date_preset="maximum") for macro history.
     3. Triangulate micro breakdowns across demographics (`["age", "gender"]`), placements (`["publisher_platform", "platform_position"]`), and hardware (`["device_platform", "impression_device"]`).

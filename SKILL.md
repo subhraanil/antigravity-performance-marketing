@@ -13,7 +13,7 @@ This skill empowers Antigravity with a unified, end-to-end performance marketing
 
 | Domain | Command | Operational Action | Execution Script / Endpoint |
 |---|---|---|---|
-| **Media Buying** | `/media-buying meta audit` | Run 5-dimensional Meta Ads forensic audit | `python workflows/meta-ads-mcp-audit.md` |
+| **Media Buying** | `/media-buying meta audit` | Run 5-dimensional Meta Ads forensic audit | `.agents/skills/meta-ads-mcp-audit/SKILL.md` |
 | **Media Buying** | `/media-buying google audit` | PMax brand negatives & search query mining | `knowledge/google_ads_playbook.md` |
 | **Budget Pacing** | `/media-buying pacing` | Ad spend pacing & 72-hour budget scaling safety audit | `python scripts/pacing_calculator.py --budget <bgt> --spent <spnt> --days-passed <d>` |
 | **Ad Copywriting**| `/copy score-headline` | Evaluate headline power words, emotional score, and sentiment | `python scripts/headline-analyzer.py --headline "<text>"` |
@@ -28,7 +28,7 @@ This skill empowers Antigravity with a unified, end-to-end performance marketing
 | **GEO / AEO** | `/seo geo robots` | Generate optimal AI search vs training `robots.txt` | `python seo/seo-suite/geo/geo_engine.py --generate-robots` |
 | **GEO / AEO** | `/seo geo llms-txt` | Generate standard `/llms.txt` markdown index | `python seo/seo-suite/geo/geo_engine.py --generate-llms` |
 | **Technical SEO**| `/seo technical audit <url>`| OpenSEO diagnostics & AI fan-out citation gaps | `python seo/seo-suite/audit/site_auditor.py --sample` |
-| **SXO** | `/seo sxo audit <url>` | Detect SERP page-type mismatch & IST/SOLL wireframe | `workflows/seo-sxo-audit.md` |
+| **SXO** | `/seo sxo audit <url>` | Detect SERP page-type mismatch & IST/SOLL wireframe | `.agents/skills/seo-sxo-audit/SKILL.md` |
 | **SEO Drift** | `/seo drift baseline <url>`| Capture pre-deploy known good DOM snapshot | `knowledge/seo_drift_and_regression_monitoring_playbook.md` |
 | **Backlinks** | `/backlinks audit <url>` | 0–100 Profile Health Score & Penguin disavow | `python seo/link-building/scripts/link_audit.py --sample` |
 | **Backlinks** | `/backlinks directories` | Filter 745+ curated platform database by DR/tag | `python seo/link-building/scripts/directory_engine.py list` |
@@ -36,14 +36,14 @@ This skill empowers Antigravity with a unified, end-to-end performance marketing
 | **Backlinks** | `/backlinks asset build` | Generate zero-leak HTML statistics research page | `python seo/link-building/scripts/stats_asset_generator.py` |
 | **Backlinks** | `/backlinks gap` | Poach referring domains linking to 2+ competitors | `python seo/link-building/scripts/competitor_gap.py --sample` |
 | **Backlinks** | `/backlinks verify` | Deterministic live DOM crawler verifying equity | `python seo/link-building/scripts/link_verifier.py` |
-| **Agency Growth**| `/agency proposal <client>`| 7-phase proposal architecture & 3-tier financial model | `workflows/proposal-preparation-sop.md` |
-| **Website Audit**| `/seo website-audit <url>` | 10-phase technical audit with "Issues-Only" report format | `workflows/technical-website-audit-sop.md` |
-| **B2B Outbound** | `/b2b linkedin-lead-generation` | Low-volume, high-converting B2B intent scout | `workflows/linkedin-lead-generation.md` |
-| **CRO & Design** | `/cro recreate-page <url>`| Pixel-perfect page recreation & conversion tuning | `workflows/website-recreation-cro.md` |
-| **Indexing** | `/seo index-sitemap <url>`| Batch sitemap validation & Search Console indexing | `workflows/sitemap-indexing-automation.md` |
-| **Publishing** | `/content publish-blog <topic>`| 2026 SEO blog drafting, WP REST API publish & index | `workflows/wordpress-blog-publishing-sop.md` |
-| **Reporting** | `/reporting slides <sheet_id>` | Google Sheets to PPTX/Slides presentation reporting | `workflows/slides-presentation-reporting-sop.md` |
-| **Core Web Vitals**| `/seo pagespeed <url>` | PageSpeed API query & CWV performance diagnostic | `workflows/pagespeed-cwv-audit-sop.md` |
+| **Agency Growth**| `/agency proposal <client>`| 7-phase proposal architecture & 3-tier financial model | `.agents/skills/proposal-preparation-sop/SKILL.md` |
+| **Website Audit**| `/seo website-audit <url>` | 10-phase technical audit with "Issues-Only" report format | `.agents/skills/technical-website-audit-sop/SKILL.md` |
+| **B2B Outbound** | `/b2b linkedin-lead-generation` | Low-volume, high-converting B2B intent scout | `.agents/skills/linkedin-lead-generation/SKILL.md` |
+| **CRO & Design** | `/cro recreate-page <url>`| Pixel-perfect page recreation & conversion tuning | `.agents/skills/website-recreation-cro/SKILL.md` |
+| **Indexing** | `/seo index-sitemap <url>`| Batch sitemap validation & Search Console indexing | `.agents/skills/sitemap-indexing-automation/SKILL.md` |
+| **Publishing** | `/content publish-blog <topic>`| 2026 SEO blog drafting, WP REST API publish & index | `.agents/skills/wordpress-blog-publishing-sop/SKILL.md` |
+| **Reporting** | `/reporting slides <sheet_id>` | Google Sheets to PPTX/Slides presentation reporting | `.agents/skills/slides-presentation-reporting-sop/SKILL.md` |
+| **Core Web Vitals**| `/seo pagespeed <url>` | PageSpeed API query & CWV performance diagnostic | `.agents/skills/pagespeed-cwv-audit-sop/SKILL.md` |
 
 ---
 
@@ -255,68 +255,69 @@ Resolves post-iOS 14.5 signal loss and cross-channel credit allocation:
 
 ---
 
-## 16. Master Knowledge Base Directory Index (25 Operational Playbooks)
+## 16. Master Knowledge Base Directory Index (22 Consolidated Playbooks)
 
 Consult detailed playbooks in `knowledge/`:
 1. [performance_marketing_frameworks.md](knowledge/performance_marketing_frameworks.md): 12-part flow, Two-Views model, Stone vs Opinion.
-2. [meta_ads_playbook.md](knowledge/meta_ads_playbook.md): Full-funnel account setup, DCT testing, CAPI.
-3. [google_ads_playbook.md](knowledge/google_ads_playbook.md): Search Alpha/Beta, PMax setup, RSA copywriting.
+2. [meta_ads_playbook.md](knowledge/meta_ads_playbook.md): Full-funnel setup, DCT testing, CAPI, Meta Ads MCP 5-phase forensic audit & placement recovery.
+3. [google_ads_playbook.md](knowledge/google_ads_playbook.md): Search Alpha/Beta, PMax setup, RSA copywriting, 4-tier search term query mining & negatives.
 4. [target_cpas_and_benchmarks.md](knowledge/target_cpas_and_benchmarks.md): Vertical metrics and unit economics formulas.
 5. [compliance_and_governance.md](knowledge/compliance_and_governance.md): EU AI Act Article 50, C2PA signing, privacy resilience.
 6. [aeo_geo_ai_search_playbook.md](knowledge/aeo_geo_ai_search_playbook.md): Princeton KDD 2024 benchmarks, 0–100 rubric, AI crawler access rules, `llms.txt`.
 7. [attribution_modeling_and_mmm.md](knowledge/attribution_modeling_and_mmm.md): Modern attribution, Google Meridian MMM, Geo-lift testing.
 8. [retention_and_email_playbook.md](knowledge/retention_and_email_playbook.md): 6 core lifecycle flows, RFM segmentation, churn signals.
 9. [google_shopping_and_gmc_feed_playbook.md](knowledge/google_shopping_and_gmc_feed_playbook.md): GMC TSV/CSV feed specs, variants, custom labels.
-10. [google_ads_playbook.md](knowledge/google_ads_playbook.md): 4-tier query classification, negative keyword lists.
-11. [technical_seo_and_website_audit_playbook.md](knowledge/technical_seo_and_website_audit_playbook.md): Screaming Frog crawl fixes, 4xx/3xx redirect chains, IndexNow API.
-12. [advanced_schema_entity_templates.md](knowledge/advanced_schema_entity_templates.md): Production JSON-LD snippets (Organization, Product, FAQPage, LocalBusiness).
-13. [webinar_funnel_and_lead_generation_playbook.md](knowledge/webinar_funnel_and_lead_generation_playbook.md): Automated webinar funnels, WhatsApp/Email nurture, and show-up rate optimization.
-14. [webinar_funnel_and_lead_generation_playbook.md](knowledge/webinar_funnel_and_lead_generation_playbook.md): Lead tracking, attendee metrics, and sales conversion scorecards.
-15. [meta_ads_playbook.md](knowledge/meta_ads_playbook.md): Meta Ads MCP tool calling taxonomy, 5-phase forensic audit, Click-Tourist filtering, and placement recovery.
-16. [ecommerce_order_and_sku_forensics_playbook.md](knowledge/ecommerce_order_and_sku_forensics_playbook.md): Shopify/store order reconciliations, contribution margins, and postcode density clustering.
-17. [digital_publishing_and_programmatic_growth_playbook.md](knowledge/digital_publishing_and_programmatic_growth_playbook.md): Digital publishing, programmatic yield optimization, Core Web Vitals, and Google Discover spikes.
-18. [offpage_link_building_and_apexlink_playbook.md](knowledge/offpage_link_building_and_apexlink_playbook.md): 745+ curated platforms, Penguin-safe anchor distributions, 30-pattern toxic link disavow, Digital PR pitch frameworks, zero-leak statistics pages, and live verification crawler.
-19. [google_search_console_intelligence_playbook.md](knowledge/google_search_console_intelligence_playbook.md): Query cannibalization resolution, striking-distance Pos 11–20 quick-wins, and period-over-period search variance.
-20. [search_experience_optimization_sxo_playbook.md](knowledge/search_experience_optimization_sxo_playbook.md): SERP reverse-engineering, page-type mismatch resolution, multi-persona intent scoring, and IST/SOLL wireframes.
-21. [seo_drift_and_regression_monitoring_playbook.md](knowledge/seo_drift_and_regression_monitoring_playbook.md): Git for SEO, capturing baselines, detecting post-deployment regressions, and triage rules.
-22. [programmatic_seo_and_indexing_bloat_playbook.md](knowledge/programmatic_seo_and_indexing_bloat_playbook.md): Dynamic page generation at scale, data uniqueness gates, anti-mad-libs conditional logic, and crawl budget preservation.
-23. [local_seo_and_google_maps_playbook.md](knowledge/local_seo_and_google_maps_playbook.md): Google Local 3-pack ranking factors, GBP optimization, primary aggregator NAP consistency, localized schema, and review velocity.
-24. [agency_proposal_architecture_and_pricing_playbook.md](knowledge/agency_proposal_architecture_and_pricing_playbook.md): 7-phase proposal engineering, 11 client pricing models, 3-tier financial forecasting (Conservative/Expected/Aggressive), and scope protection guardrails.
-25. [b2b_linkedin_lead_generation_playbook.md](knowledge/b2b_linkedin_lead_generation_playbook.md): Account-based marketing, high-intent social keyword listening, session-persistent browser emulation, and data-anchored outreach frameworks.
+10. [technical_seo_and_website_audit_playbook.md](knowledge/technical_seo_and_website_audit_playbook.md): Screaming Frog severity hierarchy, SSR hydration checks, and "Issues-Only" reporting.
+11. [advanced_schema_entity_templates.md](knowledge/advanced_schema_entity_templates.md): Production JSON-LD snippets (Organization, Product, FAQPage, LocalBusiness).
+12. [webinar_funnel_and_lead_generation_playbook.md](knowledge/webinar_funnel_and_lead_generation_playbook.md): Automated webinar funnels, WhatsApp/Email cadence, show-up rate KPIs, and proposal framing.
+13. [ecommerce_order_and_sku_forensics_playbook.md](knowledge/ecommerce_order_and_sku_forensics_playbook.md): Shopify/store order reconciliations, contribution margins, and postcode density clustering.
+14. [digital_publishing_and_programmatic_growth_playbook.md](knowledge/digital_publishing_and_programmatic_growth_playbook.md): Digital publishing, programmatic yield optimization, Core Web Vitals, and Google Discover spikes.
+15. [offpage_link_building_and_apexlink_playbook.md](knowledge/offpage_link_building_and_apexlink_playbook.md): 745+ curated platforms, Penguin-safe anchor distributions, 30-pattern toxic link disavow, Digital PR, and live verifier.
+16. [google_search_console_intelligence_playbook.md](knowledge/google_search_console_intelligence_playbook.md): Query cannibalization resolution, striking-distance Pos 11–20 quick-wins, and search variance.
+17. [search_experience_optimization_sxo_playbook.md](knowledge/search_experience_optimization_sxo_playbook.md): SERP reverse-engineering, page-type mismatch resolution, multi-persona intent scoring, and IST/SOLL wireframes.
+18. [seo_drift_and_regression_monitoring_playbook.md](knowledge/seo_drift_and_regression_monitoring_playbook.md): DOM baselines, post-deployment regression detection, and triage rules.
+19. [programmatic_seo_and_indexing_bloat_playbook.md](knowledge/programmatic_seo_and_indexing_bloat_playbook.md): Dynamic page generation at scale, data uniqueness gates, and crawl budget preservation.
+20. [local_seo_and_google_maps_playbook.md](knowledge/local_seo_and_google_maps_playbook.md): Google Local 3-pack ranking factors, GBP optimization, NAP consistency, localized schema, and review velocity.
+21. [agency_proposal_architecture_and_pricing_playbook.md](knowledge/agency_proposal_architecture_and_pricing_playbook.md): 7-phase proposal engineering, financial forecasting, responsive HTML dashboards, and scope guardrails.
+22. [b2b_linkedin_lead_generation_playbook.md](knowledge/b2b_linkedin_lead_generation_playbook.md): ABM social listening, session persistence, and `python scripts/linkedin_leads.py` outreach workflows.
 
 ---
 
-## 17. Standard Operating Procedures (28 Workflows)
+## 17. Standard Operating Skills (`.agents/skills/` & `.claude/skills/`)
 
-Standard runbooks in `workflows/` and `.agent/workflows/`:
-1. [meta-ads-mcp-audit.md](workflows/meta-ads-mcp-audit.md): 5-step automated Meta Ads MCP audit, placement waste recovery, and PAUSED staging.
-2. [proposal-preparation-sop.md](workflows/proposal-preparation-sop.md): Standard agency proposal preparation workflow, financial modeling, and executive deck generation.
-3. [technical-website-audit-sop.md](workflows/technical-website-audit-sop.md): 10-phase technical SEO & website audit protocol with "Issues-Only" client reporting standards.
-4. [linkedin-lead-generation.md](workflows/linkedin-lead-generation.md): Automated LinkedIn lead monitoring, connection discovery, and personalized outreach drafts.
-5. [website-recreation-cro.md](workflows/website-recreation-cro.md): Pixel-perfect marketing page recreation, design system extraction, and conversion friction elimination.
-6. [sitemap-indexing-automation.md](workflows/sitemap-indexing-automation.md): Sitemap crawling, indexability verification, and batch search console indexing submission.
-7. [wordpress-blog-publishing-sop.md](workflows/wordpress-blog-publishing-sop.md): 2026 SEO blog structure, REST API publishing, and instant search indexation.
-8. [slides-presentation-reporting-sop.md](workflows/slides-presentation-reporting-sop.md): Automated Google Sheets KPI data extraction to executive PPTX/Slides presentation decks.
-9. [pagespeed-cwv-audit-sop.md](workflows/pagespeed-cwv-audit-sop.md): Real-time Core Web Vitals (LCP, INP, CLS) API evaluation and DOM render-blocking diagnostics.
-10. [seo-gsc-audit.md](workflows/seo-gsc-audit.md): Google Search Console query cannibalization detection and striking-distance quick wins SOP.
-11. [seo-geo-audit.md](workflows/seo-geo-audit.md): 0–100 GEO citability audit, AI crawler robots governance, and `llms.txt` generation SOP.
-12. [seo-backlinks-campaign.md](workflows/seo-backlinks-campaign.md): ApexLink Pro 745+ directory outreach, digital PR, and live verification SOP.
-13. [seo-sxo-audit.md](workflows/seo-sxo-audit.md): Search Experience Optimization, SERP intent reverse-engineering, and IST/SOLL wireframe SOP.
-14. [seo-geo-audit.md](workflows/seo-geo-audit.md): 5-phase generative AI search visibility audit.
-15. [campaign-launch.md](workflows/campaign-launch.md): Zero-defect pre-flight launch checklist.
-16. [competitor-sweep.md](workflows/competitor-sweep.md): Competitor Ad Library, creative reverse-engineering, and backlink gaps.
-17. [client-onboarding.md](workflows/client-onboarding.md): 5-stage agency client onboarding from intake to launch.
-18. [continuous-improvement-loop.md](workflows/continuous-improvement-loop.md): Quarterly MER review and channel rebalancing.
-19. [engagement-12-part.md](workflows/engagement-12-part.md): Canonical 12-Part Strategy Flow across Four Core Documents.
-20. [check_and_index_sitemap.md](workflows/check_and_index_sitemap.md): Automated XML sitemap parser, URL health verifier, and IndexNow/Google submission.
-21. [gsc_performance.md](workflows/gsc_performance.md): Search Console API analytics extraction, CTR and click trend reporting.
-22. [linkedin_leads.md](workflows/linkedin_leads.md): LinkedIn intent lead scraping, qualification filtering, and outreach drafting.
-23. [market_report.md](workflows/market_report.md): Macro industry landscape, market weather, competitor share-of-voice analysis.
-24. [pagespeed-cwv-audit-sop.md](workflows/pagespeed-cwv-audit-sop.md): Fast CLI Core Web Vitals audit and diagnostic report generator.
-25. [paidmediaworld_blog_posting.md](workflows/paidmediaworld_blog_posting.md): End-to-end WordPress REST API publishing, category mapping, and auto-indexing pipeline.
-26. [submit_indexing.md](workflows/submit_indexing.md): Instant IndexNow and Search Console indexing batch dispatcher.
-27. [website-recreation-cro.md](workflows/website-recreation-cro.md): Complete website recreation, asset scraping, modern component redesign, and CRO hardening.
-28. [seo-drift-and-regression-monitoring_playbook.md](knowledge/seo_drift_and_regression_monitoring_playbook.md): DOM snapshots, hash verification, and automated regression alerts.
+Modern skills replacing all legacy `.agent/workflows/*.md` files:
+1. `meta-ads-mcp-audit`: 5-step automated Meta Ads MCP audit, placement waste recovery, and PAUSED staging.
+2. `proposal-preparation-sop`: Agency proposal workflow, 3-tier financial modeling, and responsive HTML dashboard generation.
+3. `technical-website-audit-sop`: 10-phase technical SEO & website audit protocol with "Issues-Only" reporting and Page-Wise scoring.
+4. `meeting-mom-generator`: ≤ 24h client MOM synthesis, single-owner action matrix, and transmittal email drafting.
+5. `linkedin-lead-generation`: Automated LinkedIn intent scouting (`scripts/linkedin_leads.py`) and outreach drafting.
+6. `website-recreation-cro`: Pixel-perfect marketing page cloning, design system extraction, and CRO hardening.
+7. `sitemap-indexing-automation`: Bulk sitemap GSC status audit + instant single-URL Google Indexing API notification.
+8. `wordpress-blog-publishing-sop`: SEO drafting, mandatory featured-image upload, paragraph HTML validation, WP REST publish & indexing.
+9. `slides-presentation-reporting-sop`: Automated Google Sheets KPI extraction to PPTX/Google Slides executive decks.
+10. `pagespeed-cwv-audit-sop`: Core Web Vitals (LCP, INP, CLS) API diagnostics and render-blocking triage.
+11. `seo-gsc-audit`: GSC API extraction (`scripts/gsc_performance.py`), cannibalization detector & striking-distance quick wins.
+12. `seo-geo-audit`: 6-phase Generative Engine Optimization audit, AI crawler governance, Princeton KDD 2024 levers & `llms.txt`.
+13. `seo-backlinks-campaign`: ApexLink Pro 745+ directory outreach, digital PR, and live verification.
+14. `seo-sxo-audit`: Search Experience Optimization, SERP intent reverse-engineering, and IST/SOLL wireframes.
+15. `campaign-launch`: Zero-defect pre-flight paid media launch checklist.
+16. `competitor-sweep`: Competitor Ad Library, creative reverse-engineering, and backlink gaps.
+17. `client-onboarding`: 5-stage agency client onboarding from intake to launch.
+18. `continuous-improvement-loop`: Quarterly MER review and channel rebalancing.
+19. `engagement-12-part`: Rapid client intake + Canonical 12-Part Strategy Flow across Four Core Documents.
+20. `content-production-serp-sop`: SERP reverse-engineered long-form content production workflow.
+21. `market-report`: Nifty 50 / HDFC Small Cap technical SMA tracking (`scripts/fetch_and_report.py`).
+22. `viral-clip-generator`: Automated short-form vertical video clipping pipeline (Research workspace).
+
+---
+
+## 19. Mandatory Pre-Delivery Quality & Execution Hygiene Gates
+
+1. **Cross-Format Reconciliation Gate**: Before delivering any multi-file client report (PDF + DOCX + XLSX + MD/HTML), run a programmatic verification script confirming 100% numeric parity across all files (totals, YoY %, Gross vs. Net definitions, dates, and narrative claims). Zero stale numbers from prior drafts.
+2. **WordPress Publishing Gate**: Verify `featured_media > 0`, zero raw markdown/newlines in HTML tags, and HTTP 200 live render before marking complete.
+3. **Live Deployment Gate**: After pushing portfolio or website updates (GitHub Pages / cPanel), fetch the live URL and hub index page to verify live visibility.
+4. **Outbound Email Hygiene Gate**: Validate syntax and domain spelling (no `.com1`, truncated TLDs, or duplicates) before exporting/dispatching emails.
+5. **Windows PowerShell 5.1 Hygiene**: Avoid complex multi-line `python -c "..."` quotes in PowerShell (stage clean scripts in `scratch/` and delete afterward); use `$env:PYTHONIOENCODING="utf-8"` for Unicode/`₹` output; check port binding before launching servers; use `$env:GIT_TERMINAL_PROMPT="0"` for non-interactive git pushes; note `Personal` has an uncommitted local `.git` with no remote (central GitHub repo is `C:\Users\test\.gemini\antigravity\scratch\antigravity-performance-marketing`).
 
 ---
 

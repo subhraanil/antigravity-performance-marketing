@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 import os
 
 html_csv = r"C:\Users\test\Videos\Personal\data\Paid Media World\Paid Media World - internal_html.csv"

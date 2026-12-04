@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 from collections import Counter
 
 html_csv = r"C:\Users\test\Videos\Personal\data\Paid Media World\Paid Media World - internal_html.csv"

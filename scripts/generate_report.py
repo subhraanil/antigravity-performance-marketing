@@ -210,7 +210,7 @@ However, the current page acts merely as a static brochure rather than an educat
 
 | Component | Current Observed State | Defect / SEO Impact | Recommended Solution |
 |---|---|---|---|
-| **Title Tag** | `Healthcare Training - Victory Healthcare Services Pvt Ltd` (57 chars) | Lacks keyword targets ("Medical Imaging", "CT MRI", "India") | `Healthcare & Radiology Imaging Training in India \| Victory HCS` (62 chars) |
+| **Title Tag** | `Healthcare Training - Victory Healthcare Services Pvt Ltd` (57 chars) | Lacks keyword targets ("Medical Imaging", "CT MRI", "India") | `Healthcare & Radiology Imaging Training in India \\| Victory HCS` (62 chars) |
 | **Meta Description** | 423 chars, auto-scraped breadcrumb text | Truncated in SERP; low click-through rate (CTR) | Benefit-driven 156-character meta description with clear CTA |
 | **H1 Tag** | **0 (MISSING)** | Major on-page ranking handicap | `<h1>Comprehensive Healthcare & Medical Imaging Training Programs</h1>` |
 | **Headings Map** | Corrupted: H3 tags wrap entire 50-word paragraphs; footer designer is H2 | Violates HTML semantics; confuses search crawlers | Demote paragraphs to `<p>`; structure H2s by modality (CT, MRI, Ultrasound) |

@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 
 issues_csv = r"C:\Users\test\Videos\Personal\data\Paid Media World\Paid Media World - issues_overview_report.csv"
 

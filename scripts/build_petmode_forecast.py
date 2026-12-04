@@ -1,4 +1,4 @@
-﻿"""
+"""
 Pet Mode — Comprehensive 3-Month Forecast Model and Report Generator
 Covers October 2026, November 2026, and December 2026 based on historical performance (May-Sep 2026),
 orders export analysis, and recommended KPI target achievement.

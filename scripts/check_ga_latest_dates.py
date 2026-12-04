@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 import openpyxl
 
 f_ga = r'C:\Users\test\Videos\Office\data\IAOL\October\IAOL-GoogleAds.xlsx'

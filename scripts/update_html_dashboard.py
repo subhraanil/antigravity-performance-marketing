@@ -1,4 +1,4 @@
-﻿import re
+import re
 
 html_content = """<!DOCTYPE html>
 <html lang="en">

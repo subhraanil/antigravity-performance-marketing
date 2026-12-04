@@ -1,4 +1,4 @@
-﻿import openpyxl
+import openpyxl
 
 file1 = r"C:\Users\test\Videos\Personal\data\Paid Media World\https___paidmediaworld.com_-Performance-on-Search-2026-10-13.xlsx"
 file2 = r"C:\Users\test\Videos\Personal\data\Paid Media World\https___paidmediaworld.com_-Performance-on-Search-2026-10-13 (1).xlsx"

@@ -1,4 +1,4 @@
-﻿import openpyxl
+import openpyxl
 import pandas as pd
 
 file_path = r'c:\Users\test\Videos\Office\data\Pet Mode\Search terms report - pet mode 7 days.xlsx'

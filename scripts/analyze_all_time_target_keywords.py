@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 
 excel_file = r"c:\Users\test\Videos\Office\data\IAOL\IAOL - Target Keywords All time.xlsx"
 df = pd.read_excel(excel_file, skiprows=2)

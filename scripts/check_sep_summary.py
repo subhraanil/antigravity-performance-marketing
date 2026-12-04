@@ -1,4 +1,4 @@
-﻿import pandas as pd
+import pandas as pd
 import os
 
 oct_folder = r'C:\Users\test\Videos\Office\data\IAOL\October'
