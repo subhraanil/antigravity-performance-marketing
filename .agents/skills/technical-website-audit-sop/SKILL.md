@@ -6,247 +6,106 @@ description: >-
 
 # Comprehensive Technical SEO & Website Audit SOP
 **Standard Operating Procedure (SOP) | TechnoExponent Digital Marketing & SEO Practice**  
-*Version 2.0 | Production Framework for Evidence-Based Website Audits*
+*Version 3.0 | Verified, Scope-Controlled Framework for Evidence-Based Website Audits*
 
 ---
 
 ## 1. Executive Overview & Purpose
 
-This standard operating procedure operationalizes an evidence-based, field-verified Technical SEO and Conversion Audit protocol for B2B SaaS, lead-generation, healthcare, and e-commerce websites. Whether auditing a traditional WordPress CMS or a modern headless JavaScript framework (Next.js, Nuxt, SvelteKit, React), this workflow ensures that every audit delivered to clients is:
-- **Evidence-Backed:** Every finding names the specific URL(s) affected, the observed state, the expected standard, business impact, and priority. No metrics are ever fabricated.
-- **Client-Ready & "Issues-Only":** Executive reports are cleanly structured to highlight defects, scope of improvement, immediate fixations, and roadmaps without cluttering the report with unrequested code implementations.
-- **Deeply Technical & Modern:** Explicitly tests Server-Side Rendering (SSR) vs. Client Hydration gaps, security header asymmetries across subdomains, mobile touch targets (WCAG 2.5.8), and AI-search crawler permissions.
-- **Dual Deliverable Formats:** Compiled into high-fidelity, presentation-grade **PDF** (via Playwright headless Chromium) and editable **DOCX** reports with weighted scorecards, status badges, and dynamic page numbering.
+This standard operating procedure operationalizes an evidence-based, field-verified Technical SEO and Conversion Audit protocol for WordPress/Elementor, Shopify, Webflow, and modern JavaScript frameworks (Next.js, Nuxt, SvelteKit, React). Every client audit must be:
+- **Strictly Verified & Non-Fabricated:** Every finding names the exact URL(s), observed HTTP/DOM/CSS/PSI output, verified status, business impact, and severity. Never place crawl stats under an `"Off-Page DA"` label; state explicitly *"Not verified (requires Ahrefs/Semrush & GSC access)"* whenever paid off-page APIs are absent.
+- **Mathematically & Scope-Consistent:** Scorecard weights must sum exactly (`sum(category_scores) == health_score`), and any projected exit ceiling must account for categories capped by excluded scopes (e.g., UI/UX capped if redesign is out of scope; Content capped if copywriting is excluded; shared hosting/server-header limits noted explicitly).
+- **Client-Ready & Clean ("Issues-Only"):** Use plain executive severity labels (**Critical**, **High**, **Mixed**, **Low**)—never internal engineering tier codes (`P0`, `P1`, `P2`, `"Tier"`)—and never dump raw code or internal agency working filenames (`01_url_inventory.csv`, etc.) into the client-facing Audit Report unless requested.
+- **Dual Deliverable Formats:** Compiled into presentation-grade **PDF** (Playwright headless Chromium) and editable **DOCX** reports with verified page parity and zero stale numbers.
 
 ```mermaid
 flowchart TD
-    A["Phase 1: Discovery & URL Inventory\n(robots.txt, sitemaps, REST APIs, junk probes)"] --> B["Phase 2: Per-Page Extraction & Link Graph\n(Status, TTFB, canonicals, H1s, words, forms)"]
-    B --> C["Phase 3: Modern JS Framework & SSR Probing\n(Radix UI, unmounted accordion text, template boilerplate)"]
-    C --> D["Phase 4: Security & Subdomain Governance\n(Header asymmetry, SSL/TLS, return navigation)"]
-    D --> E["Phase 5: Mobile & Accessibility Verification\n(390px viewport, WCAG 2.5.8 touch targets)"]
-    E --> F["Phase 6: Search & AI Readiness (GEO/AEO)\n(AI crawlers, entity signals, crawlable text)"]
-    F --> G["Phase 7: Report Generation (DOCX + PDF)\n(generate_issue_only_report_engine.py)"]
+    A["Phase 1: Full Discovery & Dual-Sitemap Audit\n(robots.txt saved, ALL sitemaps, REST APIs, canonical host)"] --> B["Phase 2: Complete Per-Page Extraction & Provenance\n(100% SF/crawl + sitemap parity, H1-H6, nofollow, #, dims, CSS 404s)"]
+    B --> C["Phase 3: Stack, Plugins & JS Hydration Audit\n(Apache/LiteSpeed/Nginx, AWSM/Yoast/CF7/Newsletter deps, SSR vs JS)"]
+    C --> D["Phase 4: Privacy/Consent, Security & Host Governance\n(Consent Mode v2, CASL, HSTS scope, CSP Report-Only, subdomain checks)"]
+    D --> E["Phase 5: Multi-Run PSI (3-Run Min/Med/Max) & Visual UX\n(3-run lab medians, CrUX check, LCP element ID, hero CTA & widget overlaps)"]
+    E --> F["Phase 6: Single-Graph Schema, Locale & AI Policy (GEO/AEO)\n(Yoast php filters, sameAs vs subjectOf, hasMap, Search vs Training bots)"]
+    F --> G["Phase 7: Report Generation & Automated QA Gate\n(DOCX + PDF + zero P0/P1/P2 jargon + math & placeholder verification)"]
 ```
 
 ---
 
 ## 2. Core Reporting Standard: The "Issues-Only" Executive Report
 
-To maximize executive impact and avoid premature developer disagreements, all client audit deliverables adhere to the **Four Pillars of Executive Reporting**:
+To maximize executive clarity and avoid dev/scope confusion, all standalone client audit reports follow these non-negotiable standards:
 
-### 2.1 Highlight All Issues Only (Zero Solution Code Dumps)
-- **Rule:** Never paste raw developer code (e.g., `app/sitemap.ts`, `app/layout.tsx`, Nginx configuration blocks) into the executive client audit report unless explicitly contracted for engineering handoff.
-- **Format:** Present each defect in a standardized Issue Card / Callout:
-  - `Title`: Precise technical defect (e.g., *Default Next.js 13 Template Description in Production*).
-  - `Severity`: **Critical**, **High**, **Medium**, or **Low**.
-  - `Affected URLs`: Exact URLs where the defect was observed.
-  - `Observed Defect & Impact`: Plain-English explanation of what was found and why it hurts revenue, CTR, or indexing.
+### 2.1 Severity Labeling & Anti-Inflation Standard
+- Use plain severity labels only: **Critical**, **High**, **Mixed**, **Low**. Never output engineering triage labels (`P0`, `P1`, `P2`, `"Tier"`, `"tiered"`).
+- Avoid labeling 9 of 10 categories "Critical". Reserve **Critical** for active indexing failures, missing/dead core templates, broken primary navigation (`#` footer links), live 404 staging assets, or failing Core Web Vitals. Put missing optional image `title` tooltips and modern-browser `target="_blank"` `noopener` hardening strictly under **Low**.
 
-### 2.2 Scope of Improvement (5 Strategic Pillars)
-Always synthesize domain potential across these 5 dimensions:
-1. **Search Visibility & AI Discovery:** Moving from zero/low visibility to Page 1 rankings and AI engine citations (ChatGPT, Perplexity, Google AI Overviews).
-2. **Technical Governance & Crawl Hygiene:** Establishing 100% crawl efficiency, valid sitemaps, canonical tags, single-hop redirects, and uniform security headers.
-3. **Topical Authority & Content Depth:** Expanding thin brochure sites into authoritative technical hubs with industry-specific landing pages and technical explainers.
-4. **Conversion Funnel & Mobile Usability:** Eliminating dead links and "Under Construction" roadblocks, unifying subdomain contact flows, and ensuring WCAG-compliant tap targets.
-5. **Brand Authority & E-E-A-T Elevation:** Elevating domain and brand authority through verified physical addresses, executive credentials, enterprise NDA assurances, and legitimate legal policies.
+### 2.2 Scope & Audience Boundary Rules (Zero Clutter)
+- **No Unrequested Implementation Code:** Never paste raw PHP filters, `.htaccess` snippets, or JSX into an executive client Audit Report.
+- **No Internal Working-File Clutter in the Audit Report:** Do not print a table of internal engineering CSV/JSON filenames (`01_url_inventory.csv`, `03_issues_log.csv`, etc.) inside a standalone client-facing Audit PDF unless the client requested a technical handoff manifest there; keep companion blueprints mapped inside the Strategy/SOW or internal audit folder. Keep `"Scope of Improvement"` in the Audit Report focused on high-level SEO & AI pillars rather than low-level DevOps/analytics implementation tasks when the engagement separates them.
+- **Each Issue Entry Includes:** `Title`, `Severity` (`Critical` / `High` / `Mixed` / `Low`), `Affected URL(s) / Scope`, and `Observed Defect & Impact`.
 
-### 2.3 Immediate Fixation Needed (Emergency Priority)
-- Isolate the **6 to 9 emergency items** that actively harm brand credibility, user experience, or search indexing right now.
-- These represent the "Sprint 1" punch list for the client's internal team or agency onboarding.
-
-### 2.4 What Will Be the Next Step (Strategic 4-Phase Roadmap)
-Structure all recommended remediation into a chronological, achievable roadmap:
-- **Phase 1: Emergency Technical Cleanup (Days 1–15):** Fix metadata boilerplate, eliminate duplicate H1s, deploy sitemaps, add canonicals, set temporary `noindex, follow` on unfinished drafts, and fix mobile touch targets.
-- **Phase 2: Core Solution Content & Trust Architecture (Days 16–45):** Rebuild core service/solution pages (1,000+ words), draft real legal policies, add company trust signals to the footer, and deploy Schema.org structured data.
-- **Phase 3: Industry Expansion & B2B Inbound Scaling (Days 46–90):** Launch industry-specific landing pages, build interactive tools/calculators, and pursue high-authority industry backlinks.
-- **Phase 4: Field Verification & Authority Rescoring (Days 90+):** Pull live Chrome User Experience Report (CrUX) field data for LCP/INP/CLS, audit mobile usability on real devices, verify AI citations, and re-score the domain out of 100.
+### 2.3 Timeline, Calendar Day & Post-Handover Math
+- Always use a single consistent day unit (**calendar days** preferred: e.g., `Week 1: Days 1–7`, `Weeks 2–3: Days 8–21`, `Weeks 4–7: Days 22–49`, `Weeks 8–10: Days 50–70`). Never mix business days (`Days 1–5`) with calendar-day phases.
+- Clearly distinguish **Handover Day** (e.g., Day 70), **Post-Handover Support Window** (e.g., 30 days to ~Day 100), and **Post-Handover KPI Review** (e.g., 90 days *after handover* = ~Day 160, never mislabeled as `"Day 90"` from start!).
 
 ---
 
-## 3. The 10-Phase Technical Audit Protocol
+## 3. The 10-Phase Technical Audit Protocol (Hardened)
 
-### Phase 1: Discovery & URL Inventory
-1. **`robots.txt` Probing:** Fetch `https://domain.com/robots.txt`. Record all `Allow`, `Disallow`, and `Sitemap:` directives. Check for bot-specific rules (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`). Flag if `robots.txt` redirects to the homepage or lacks a sitemap pointer.
-2. **Sitemap Discovery:** Probe `/sitemap.xml`, `/sitemap_index.xml`, `/wp-sitemap.xml`, `/page-sitemap.xml`. Recursively expand sub-sitemaps and extract all `<loc>` entries and `<lastmod>` timestamps.
-3. **Architecture & CMS Fingerprinting:** Identify whether the site runs WordPress (Elementor, Divi), Shopify, Webflow, or a modern JavaScript framework (Next.js App Router, Nuxt, SvelteKit, Astro).
-4. **REST API & Staging Probes:** Test `/wp-json/wp/v2/pages`, `/feed/`, `/?s=`, `/?p=1`, `/.env`, `/.git/config`, `/_next/static/`.
-5. **Master Inventory CSV:** Generate `01_url_inventory.csv` tagged as `sitemap-only`, `crawl-only`, or `both`.
+### Phase 1: Discovery, `robots.txt` & Dual-Sitemap Governance
+1. **`robots.txt` Probing (MANDATORY LIVE CAPTURE):** Fetch `https://domain.com/robots.txt` verbatim (with `allow_redirects=False`). Record HTTP status, all `User-agent`, `Allow`, `Disallow`, `Sitemap:` directives, whether CSS/JS/uploads are blocked, whether a retired static sitemap is referenced, and exact bot rules (`GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `Claude-SearchBot`, `PerplexityBot`, `Google-Extended`). Never leave a placeholder `[paste robots.txt here]`.
+2. **Exhaustive Sitemap Discovery (NEVER STOP ON FIRST HIT):** Probe **all** of `/sitemap.xml`, `/sitemap_index.xml`, `/wp-sitemap.xml`, and sub-sitemaps *without breaking on the first 200 response*. Catch dual conflicting sitemaps (e.g., an outdated static `/sitemap.xml` containing 404 URLs alongside Yoast's `/sitemap_index.xml`). Log exact URL counts per sub-sitemap (`posts`, `pages`, custom post types, builder templates like `elementor-hf`, `uncategorized`, job/product taxonomies).
+3. **Exact Sitemap Clean-Target Formula:** Verify math explicitly (e.g., `99 total -> 27 core [19 pages + 8 posts] + N active jobs [+ /jobs/ archive if N >= 1]`). Account for `N = 0` active items explicitly.
+4. **CMS, Stack, REST API & Host Probes:** Inspect actual HTTP response headers (`Server`, `X-Powered-By`, `CF-Ray`, `X-Cache`, `Cache-Control`), WP REST API (`/wp-json/wp/v2/pages`, custom post types), and sensitive exposures (`/.env`, `/.git/config`). Never recommend `LiteSpeed Cache` on Apache or Nginx servers.
+5. **Canonical Host Check (`www` vs non-`www`):** Compare client brief/RFP URL against live `http://` -> `https://` -> canonical 301 chains. Flag discrepancies for GSC verification + client sign-off before editing DNS or `.htaccess`.
 
-### Phase 2: Per-Page Extraction & Link Graph
-Crawl up to the cap (default: 500 URLs) and record in `02_page_data.csv`:
-- Status code, redirect chain (logging each 301/302/307/308 hop), response time (TTFB), HTML byte size.
-- Indexability status, canonical URL (self-referencing / cross-domain / missing), meta robots, `X-Robots-Tag`.
-- Title tag (character count + pixel width estimate), meta description (character count).
-- Heading outline: count and exact text of all `<h1>` tags, `<h2>`/`<h3>` outlines.
-- Main body word count (excluding boilerplate navigation and footer).
-- Image metrics: total count, missing `alt` attributes, missing `width`/`height` attributes.
-- Conversion indicators: presence of forms, phone numbers (`tel:`), email links (`mailto:`), chat widgets.
-- Internal Link Graph: generate `03_link_graph.csv` (source URL -> target URL -> anchor text -> follow/nofollow).
+### Phase 2: Complete Per-Page Extraction & Screaming Frog Parity
+1. **Crawl Mode Disclosure:** Always state whether Screaming Frog / automated crawl ran in **HTTP/HTML (non-JS) mode** or **JavaScript-rendered mode**, and schedule JS rendering / GSC URL Inspection when carousels, sliders, or SPA hydration drive CLS/rendering.
+2. **100% CSV Row Parity (`01_url_inventory.csv` & `02_page_data.csv`):**
+   - `01_url_inventory.csv` MUST include **every** URL across all discovered sitemaps PLUS **every** crawled URL (tagging `Yoast/Static Sitemap`, `Screaming Frog Crawl`, or `Orphan/Unlinked`). Never drop unlinked sitemap-only URLs or use shortened sample slices.
+   - `02_page_data.csv` MUST include **every** crawled HTML row with: URL, HTTP Status, Indexability, Title + length + pixel width, Meta Description + length, `H1` count & text, `H2` count & first H2, Word Count, Flesch Readability, Crawl Depth, Canonical, Meta Robots, **Internal `rel="nofollow"` count**, and **dead `#` link count**.
+3. **CSS Asset 404 & Inline Style Scan:** Inspect active child-theme stylesheets (`style.css`) and Elementor post CSS for hardcoded staging paths (`/staging/`, `/child-theme/wp-content/...`) causing 404s, and count global `text-transform: capitalize` rules forcing Title Case on body paragraphs.
 
-### Phase 3: Modern JS Framework & SSR Auditing
-For modern JavaScript web applications (Next.js, React, Vue, SvelteKit):
-1. **Template & Starter Boilerplate:** Inspect `<head>` metadata, OpenGraph tags, and page footers for leftover starter boilerplate (e.g. `shadcn/taxonomy`, Create React App defaults).
-2. **Server-Side Rendering (SSR) vs. Client Hydration:** Test whether interactive UI components (Radix UI, shadcn, headless UI accordions, tabs, modal dialogs) render their text content into the initial server HTML payload. If closed accordions render as `<div hidden=""></div>` with empty text, crawlers see 0 words of answers.
-3. **Ephemeral Staging Asset Leaks:** Inspect `og:image`, canonical tags, and CDN assets to ensure they do not point to temporary branch deployments (e.g. `*.vercel.app`, Netlify previews, or AWS S3 staging buckets).
+### Phase 3: Remediation Conflict & Custom Post Type Verification
+1. **Verify Native Plugin Schema Before Recommending Custom Markup:** Check whether job/product/SEO plugins (`AWSM WP Job Openings`, WooCommerce, Yoast SEO) *already* emit `JobPosting`, `Article`, or `BreadcrumbList` JSON-LD before flagging them missing. Inspect for missing required/recommended properties (`validThrough`, pricing, availability).
+2. **Expired Time-Sensitive Listings (`410` vs `301` vs `noindex`):** Never bulk-`301` expired jobs/products to a generic hub/listing page (Google classifies bulk off-topic redirects to a parent archive as **Soft 404s**). Recommend **HTTP `410 Gone`** (or a dedicated "Position Closed" state) for expired listings, reserving `301` strictly for true 1:1 replacements. If active count `N = 0`, `noindex` the empty archive.
+3. **Orphan Stubs & Duplicate URLs (GSC-First Rule):** Never blindly unpublish live orphan stubs (risks creating sudden 404s if already indexed), and never recommend `301`-redirecting a duplicate URL into a stub that is simultaneously being `noindex`ed. Mandate: *Check GSC indexation first -> apply `noindex, follow` + exclude from sitemaps -> defer `301` until the final replacement page launches.*
 
-### Phase 4: Indexability & Directive Governance
-1. **Meta Robots Audit:** Check all URLs for `noindex`, `nofollow`, or `noarchive`.
-2. **Default Indexability of Placeholder Pages:** Identify any "Under Construction", coming soon, or Latin Lorem Ipsum legal pages that return HTTP 200 without a `noindex` tag. Mandate immediate temporary `noindex, follow` directives until full content is published.
-3. **Canonical Hygiene:** Verify self-referencing canonical tags exist across 100% of indexable pages.
+### Phase 4: Privacy, Consent Mode v2, Security & Script Dependency Checks
+1. **Consent & Marketing Compliance Audit:** Inspect live network requests / DOM for GA4 (`google-analytics.com/g/collect`), Google Site Kit, GTM, or newsletter forms (`Email Subscribers`, Mailchimp, etc.). If GA4/marketing events fire with **zero cookie banner / Consent Mode v2**, flag DPDP (India), PIPEDA/CASL (Canada), or GDPR compliance gaps cleanly (and note legal review boundaries).
+2. **Non-Form Script Dependency Check:** Before advising dequeuing global reCAPTCHA or JS assets on non-contact pages, verify whether footer newsletter forms or global popups depend on them.
+3. **Safe Security Header Rollout:** Verify missing headers server-wide across both HTML documents and static assets. Always advise rolling out `Strict-Transport-Security` with a **short `max-age`** and **no `includeSubDomains` or `preload`** until sister domains/subdomains are verified; roll out `Content-Security-Policy` in **`Report-Only`** mode first on WordPress/Elementor sites due to inline scripts. Note host-level `Server`/`PHP` header suppression dependencies.
 
-### Phase 5: Security & Subdomain Governance
-1. **SSL/TLS Protocol:** Verify TLS 1.2+ (TLS 1.3 preferred) and calculate days remaining before certificate expiry.
-2. **Security Headers Check:** Inspect `Strict-Transport-Security` (verify `includeSubDomains`), `X-Frame-Options`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, and `Content-Security-Policy`.
-3. **Subdomain Asymmetry:** Verify whether subdomains (e.g. `solutions.domain.com`, `app.domain.com`) have divergent security headers compared to the root domain.
-4. **Subdomain Trust & Return Navigation:** Ensure lead capture forms on subdomains have working, prominent links back to the marketing homepage and include consistent branding to avoid triggering phishing red flags with cautious B2B buyers.
+### Phase 5: Multi-Run PageSpeed Insights (PSI) & Visual UX Inspection
+1. **3-Run PSI Protocol (Min / Median / Max):** Run authenticated PageSpeed Insights v5 API **3 times** per measured URL/device (e.g., Home Mobile, Home Desktop, Primary Service(s)). Record every run (`Run 1`, `Run 2`, `Run 3`) plus `Min`, `Median`, and `Max` in a dedicated run log (`09_psi_run_log.csv`). Report the **Median + Observed Range** (e.g., `LCP 6.6s [range 6.6–13.8s]`). Never quote a single volatile run as steady state.
+2. **CrUX Check & Re-Scoring Rule:** Record `loadingExperience` CrUX status (state explicitly when `CrUX_keys: []` due to insufficient Chrome traffic). Define re-scoring upfront: same URLs, same 3-run PSI median, lab data; an improvement counts when the new median falls outside the baseline's run-to-run range.
+3. **Visual DOM Inspection:** Check desktop (`1440px`) and mobile (`390px`) screenshots/DOM for floating widget collisions (e.g., dark box overlapping WhatsApp CTA), hero CTA routing mistakes, counters frozen at `0`, and image `width`/`height` omissions causing CLS. Note whether filenames can only be fixed on *new uploads* to avoid breaking production asset links.
 
-### Phase 6: Mobile Usability & Accessibility (WCAG 2.5.8)
-1. **Mobile Emulation:** Render pages via Playwright under standard mobile viewports (e.g. iPhone 13, 390×844px).
-2. **Touch Target Dimensions:** Measure interactive elements (buttons, tab switchers, form inputs). Flag any button failing the WCAG 2.5.8 standard (minimum 44×44px or 48×48px tap target), such as undersized 24px submit buttons.
-3. **Form Accessibility:** Verify explicit `<label>` tags for all input fields and textareas.
-
-### Phase 7: Core Web Vitals (Lab vs. Field CrUX Data)
-1. **Lab Synthetic Timing:** Measure TTFB (< 800ms) and FCP (< 1800ms) via Playwright / Lighthouse.
-2. **Field Data Clarification:** Explicitly inform clients that fast lab TTFB does not equal a passing Core Web Vitals score. Google evaluates 28-day rolling Chrome User Experience Report (CrUX) field data for LCP, INP, and CLS. Note when zero-traffic domains lack CrUX data, and mandate re-testing at Day 90+.
-
-### Phase 8: Structured Data (Schema.org)
-1. Verify presence of valid JSON-LD schemas.
-2. Validate standard schema types: `Organization`, `LocalBusiness`, `SoftwareApplication` / `Product`, `BreadcrumbList`, `FAQPage`.
-3. Flag any unverified reviews or fabricated `aggregateRating` properties.
-
-### Phase 9: AI-Search Readiness (GEO / AEO) & Entity Signals
-1. **AI Crawler Permissions:** Confirm `robots.txt` does not inadvertently block `GPTBot`, `ClaudeBot`, `PerplexityBot`, or `Google-Extended`.
-2. **Entity Clarity:** Ensure Organization schema includes authoritative `sameAs` links (LinkedIn, Crunchbase, Wikipedia).
-3. **Crawlable Content Volume:** Verify the site contains substantive, direct-answer copy that AI engines can extract and cite in conversational responses.
-
-### Phase 10: Automated Report Generation
-1. Compile findings into `audit_data.json`.
-2. Run `scripts/generate_issue_only_report_engine.py` to produce both `[Client]_SEO_Audit_Report.docx` and `[Client]_SEO_Audit_Report.pdf`.
+### Phase 6: Single-Graph Schema, Locale & AI Search Policy (AEO/GEO)
+1. **Single `@graph` Rule (Zero Parallel Scripts):** On Yoast SEO / RankMath sites, NEVER inject a second standalone JSON-LD `<script>` block beside Yoast—this creates split `Organization` / `WebSite` nodes. Extend Yoast's native `@graph` via PHP filters (`wpseo_schema_graph_pieces`, `wpseo_schema_organization`). Disable duplicate builder toggles (such as Elementor Accordion's native FAQ schema toggle) so a single documented source drives one `FAQPage` node.
+2. **Accurate Schema Semantics:**
+   - `sameAs`: Official entity identity & social profiles ONLY (LinkedIn, X, Facebook, Instagram, YouTube, Wikidata, Crunchbase)—never `share.google` short links and never third-party press articles.
+   - `subjectOf` / `mentions`: Verified live HTTP-200 press articles / editorial coverage.
+   - `hasMap`: Canonical Google Maps URL resolved from each verified GBP (`ProfessionalService` / `LocalBusiness` for multi-office businesses when paid Local SEO plugins aren't used).
+   - `FAQPage`: Position for AEO/GEO and structured Q&A clarity—never promise Google FAQ rich results for commercial B2B sites (Google restricts those to authoritative government/health sites).
+3. **Locale Precision (e.g., India `en-IN`):** Remember WordPress lacks an `en-IN` core site-language setting (defaults to `en-US`). Specify implementing `en-IN` via `language_attributes` (`<html lang>`), Yoast `wpseo_locale` (`og:locale`), and schema `inLanguage` filters. Defer `hreflang` (`en-IN` / `en-CA` / `x-default`) until destination international pages actually exist with real content (and settle URL convention like `/ca/` early).
+4. **AI Search Strategy (`Week 1 Policy Decision`):** Separate **AI Search Bots** (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`), **AI Training Bots** (`GPTBot`, `ClaudeBot`, `Google-Extended` — affects Gemini training only, not Search/AI Overviews), and **User-Triggered Fetchers** (`ChatGPT-User`, `Claude-User`). Present this as an explicit **Week 1 Client Policy Decision** (and remember Cloudflare AI-bot settings override `robots.txt`). Include **Bing Webmaster Tools** setup for ChatGPT Search/Copilot coverage, and rank `/llms.txt` strictly as low-priority hygiene below content structure and schema (disclose that no major AI engine confirms reading it).
 
 ---
-
-
----
-
-## Phase 5.1: Page-Wise Semantic Scoring Rubric
-
-When auditing specific high-priority landing pages, calculate the standardized Page-Wise Score (0–100):
-
-| Component | Weight | Evaluation Criteria | Scoring Bands |
-|---|---|---|---|
-| **Content Depth** | 25% | Word count & topical completeness | Thin (<300 words): 0 pts; Moderate (300-999 words): 15 pts; Comprehensive (1000+ words): 25 pts |
-| **Readability & Formatting** | 25% | Flesch Reading Ease, H2/H3 scanability, bullet points | Difficult/dense: 10 pts; Standard/Scanable: 20 pts; Easy & structured: 25 pts |
-| **Keyword Architecture** | 25% | Primary keyword in Title, H1, Meta Description, first 100 words | Missing in core tags: 0-10 pts; Partial coverage: 15-20 pts; Full semantic coverage: 25 pts |
-| **Technical & Speed** | 25% | Mobile CWV score & schema validation | CWV failing (<50): 5 pts; Needs Improvement (50-89): 15 pts; Passing (90+): 25 pts |
 
 ## 4. Automated Tooling & Scripts Reference
 
-### 4.1 Crawl & Metric Extraction
-```bash
-python scripts/run_website_audit.py --url "https://example.com/" --service "https://example.com/primary-service/" --country "India" --out "website audit/example.com"
-```
-
-### 4.2 Probing Headers, SSR & Mobile Tap Targets
-Create a client-specific probe or use the verified templates in `scripts/`:
-- `scripts/verify_expanded_checks.py`: Probes `robots.txt`, security headers, exposed dev artifacts (`/.env`, `/.git`), and `meta robots` across all routes.
-- `scripts/verify_mobile_a11y.py`: Launches Playwright in mobile viewport (390px) to measure bounding boxes of buttons and audit accordion hydration.
-
-### 4.3 Universal Report Generator
-```bash
-python scripts/generate_issue_only_report_engine.py --data "website audit/client/audit_data.json" --out "website audit/client" --prefix "Client_SEO_Audit_Report"
-```
-
-The script automatically handles:
-- Executive Cover Page with Weighted Score Box (`XX / 100`)
-- Executive Summary & Baseline Metrics Callout
-- 10-Category Technical Health Scorecard Table with Badges (`Critical`, `Warning`, `Pass`)
-- Complete Issue Catalog with Callouts
-- 5-Pillar Scope of Improvement
-- Numbered Immediate Fixation List (Emergency Priority)
-- 4-Phase Chronological Roadmap Table
-- Pixel-perfect A4 pagination with dynamic header/footer page numbers
+- **Crawl & Full Discovery:** `scripts/run_website_audit.py` (probes `robots.txt` verbatim, **all** sitemaps without stopping on first hit, WP REST API, security headers, HTML extraction, internal/external `nofollow` + `#` links, JSON-LD `@type` inventory, and missing `<img>` dimensions into 100%-complete `01_url_inventory.csv`, `02_page_data.csv`, and `03_link_graph.csv`).
+- **Multi-Run PSI Probe:** Execute 3 runs per priority URL/device via Google PageSpeed Insights v5 API and record `Min`, `Median`, `Max`, and CrUX status in `09_psi_run_log.csv`.
+- **Report Builder:** Compile verified findings into `audit_data.json` (or dedicated client script / `scripts/generate_issue_only_report_engine.py`) ensuring zero placeholder fields. Never invent a `"Domain Authority"` field if unverified; label off-page metrics explicitly as pending Ahrefs/Semrush/GSC verification.
 
 ---
 
-## 5. Standardized Audit Data Schema (`audit_data.json`)
+## 5. Mandatory Pre-Delivery QA Verification Gate (Automated + Manual)
 
-When preparing audit data for automated generation, structure `audit_data.json` as follows:
-
-```json
-{
-  "client_name": "Client Brand Name",
-  "domain": "https://www.example.com/",
-  "primary_service": "https://www.example.com/service/",
-  "core_offering": "Core B2B / eCommerce Offering",
-  "technology_stack": "Next.js / WordPress on Hosting Provider",
-  "audit_date": "Current Date (Live Probed & Verified)",
-  "domain_authority_summary": "Moz DA X | Semrush AS X | Organic Traffic: X",
-  "health_score": 45,
-  "badge_text": "B2B Technical SEO & On-Page Audit",
-  "report_title": "SEO & WEBSITE AUDIT REPORT",
-  "meta_items": [
-    ["Target Website:", "https://www.example.com/"],
-    ["Primary Service Page:", "https://www.example.com/service/"],
-    ["Core Value Proposition:", "Description of core value"],
-    ["Technology Framework:", "Next.js / WordPress / Shopify"],
-    ["Audit Verification Date:", "Date of audit"],
-    ["Overall Website Health Score:", "45 / 100 (Remediation Required)"]
-  ],
-  "executive_summary": [
-    {"bold_prefix": "Executive Context: ", "text": "..."},
-    {"bold_prefix": "Verified Baseline: ", "text": "..."},
-    {"bold_prefix": "Live Probed Facts: ", "text": "..."}
-  ],
-  "scorecard": [
-    ["Crawlability & Sitemaps", "10", "2 / 10", "Fail", "Primary defect description"],
-    ["Indexability & Canonicals", "10", "4 / 10", "Critical", "Primary defect description"],
-    ["On-Page Metadata", "10", "3 / 10", "Critical", "Primary defect description"],
-    ["Heading Structure (H1/H2)", "10", "5 / 10", "Warning", "Primary defect description"],
-    ["Content Depth & Indexability", "10", "2 / 10", "Critical", "Primary defect description"],
-    ["Performance & Speed", "10", "10 / 10", "Pass", "Fast response times"],
-    ["Structured Data (Schema)", "10", "0 / 10", "Fail", "Missing JSON-LD"],
-    ["E-E-A-T & Trust Signals", "10", "3 / 10", "Critical", "No address or legal policies"],
-    ["Security & Architecture", "10", "5 / 10", "Warning", "Missing security headers"],
-    ["Mobile & Accessibility", "10", "4 / 10", "Critical", "Undersized buttons"],
-    ["TOTAL WEIGHTED SCORE", "100", "45 / 100", "Critical", "Immediate remediation required"]
-  ],
-  "issues": [
-    {
-      "title": "Issue Title",
-      "severity": "Critical",
-      "urls": "https://example.com/page",
-      "impact": "Observed defect and its business impact on SEO or conversions."
-    }
-  ],
-  "scope_of_improvement": [
-    {"bold_prefix": "1. Search Visibility & AI Discovery: ", "text": "..."},
-    {"bold_prefix": "2. Technical Governance & Crawl Hygiene: ", "text": "..."},
-    {"bold_prefix": "3. Topical Authority & Content Depth: ", "text": "..."},
-    {"bold_prefix": "4. Conversion Funnel & Mobile Usability: ", "text": "..."},
-    {"bold_prefix": "5. Brand Authority & E-E-A-T Elevation: ", "text": "..."}
-  ],
-  "immediate_fixations": [
-    "Fix description 1",
-    "Fix description 2"
-  ],
-  "roadmap": [
-    {"phase": "Phase 1: Emergency Cleanup\n(Days 1–15)", "objectives": "...", "milestone": "..."},
-    {"phase": "Phase 2: Core Solution Content\n(Days 16–45)", "objectives": "...", "milestone": "..."},
-    {"phase": "Phase 3: Industry Expansion\n(Days 46–90)", "objectives": "...", "milestone": "..."},
-    {"phase": "Phase 4: Field Verification\n(Days 90+)", "objectives": "...", "milestone": "..."}
-  ]
-}
-```
-
----
-
-## 6. Pre-Delivery Quality Assurance (QA) Checklist
-
-Before delivering the audit reports to the client or account lead, verify:
-- [ ] **No Speculative Code Dumps:** Ensure the executive DOCX and PDF do not contain unrequested developer implementation scripts.
-- [ ] **Evidence Attached:** Every issue specifies exact `URL(s)`, `Observed Defect`, `Severity`, and `Impact`.
-- [ ] **Live Probing Completed:** Header checks, `robots.txt`, and mobile rendering were actually run; no unverified assumptions remain.
-- [ ] **File Parity:** Both `.docx` and `.pdf` versions exist in the output directory, have identical content, and render with intact formatting.
-- [ ] **Page Numbering:** The PDF correctly shows page numbers (`Page X`) and clean margins without text overlapping table boundaries.
-- [ ] **Links Function:** All links to files in markdown summaries use clickable `file://` hyperlinks for easy client access.
-- [ ] **Cross-Format Reconciliation Verified:** Every metric, total, percentage, and Gross vs. Net definition matches 100% across DOCX, PDF, XLSX, HTML, and Markdown summaries (no stale numbers from prior drafts).
+Before delivering any Audit Report (PDF/DOCX) or companion CSV/JSON files, run an automated Python verification check confirming **100% pass** on every item:
+- [ ] **Zero Placeholders & Unverified Claims:** Zero `[paste...]`, `[TBD]`, fabricated DA/traffic numbers, or assumed `robots.txt` contents; every stat/header/PSI figure matches logged tool output.
+- [ ] **Arithmetic & Scope Ceiling Verified:** Category scores sum exactly to `health_score`; `scope_ceiling` reflects mathematical category caps for out-of-scope work; issue severity counts match the exact rows in `03_issues_log.csv`.
+- [ ] **Clean Severity Labels Only:** Zero `P0`, `P1`, `P2`, `tier`, or `tiered` matches inside client-facing PDF/DOCX deliverables (use `Critical`, `High`, `Mixed`, `Low`).
+- [ ] **100% CSV Parity & Sequential File Integrity:** `01_url_inventory.csv` includes all sitemap + all crawled URLs; `02_page_data.csv` matches 100% of crawled HTML rows; metadata title recommendations verified `<= 60` chars programmatically.
+- [ ] **Timeline & Conflict Consistency:** Consistent calendar-day windows (`Week 1: Days 1–7`, etc.), handover vs `+30d` support vs `+90d` post-handover review (`~Day 160`) math verified; zero contradictions between job pruning vs `JobPosting`, stub `noindex` vs `301`, or single-graph schema vs plugin toggles.
+- [ ] **DOCX & PDF Visual / File Parity:** Both `.pdf` and `.docx` open cleanly, share identical numbers/sections (no internal file-dump tables in client Audit PDFs unless requested), and links use clickable `file:///...` URIs.

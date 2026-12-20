@@ -229,6 +229,14 @@ Clear operational boundaries avoid scope creep and protect agency profitability:
    - Cancellation within 15 days: 50% refund.
    - Cancellation after 21 days: 0% refund (100% retained).
 
+### 7.3 Technical SEO, Audit & AEO/GEO Scope-of-Work (SOW) Standards
+When preparing a standalone Technical SEO / AEO / GEO Scope of Work (especially partial-scope or zero-pricing SOWs extracted from a client RFP):
+- **Honour Pricing & Scope Exclusions Strictly:** If the engagement is scoped only to technical SEO / AEO-GEO (excluding UI/UX redesigns, net-new page builds, or net-new copywriting) or excludes commercial pricing/quotes, remove all fee tables and cap any scorecard ceiling mathematically (`Scope Ceiling`), documenting excluded categories explicitly.
+- **1-to-1 RFP Traceability Matrix (Mandatory Appendix A):** Whenever an RFP enumerates line items (e.g., 28 Technical SEO + 11 AEO/GEO items), never summarize only 4–5 broad pillars and claim `"All X items covered"`. Include a compact Appendix matrix mapping every single RFP ID (`RFP Item -> Deliverable/Action -> Calendar Phase -> Controllable Evidence of Completion`).
+- **Controllable Engineering Exit Gates & Documented Exceptions:** Because live rankings, AI citations, shared-host TTFB, and server-level banners depend on external platforms/host access, gate sign-off on controllable checks (`0 Critical & 0 High in-scope errors`, clean sitemap count formula, `0 Schema Validator errors` on a single graph, consent-gated analytics, 3-run PSI medians vs baseline) and list documented exceptions (e.g., deferred `hreflang` until international build scopes go live; client-supplied copy/FAQ approvals).
+- **Consistent Calendar-Day Plan & Design-Team Handoff:** Use unified calendar days (`Week 1: Days 1–7`, `Weeks 2–3: Days 8–21`, etc.), specify exact post-handover bug support (`~Day 100`) and post-handover KPI review (`90 days after handover = ~Day 160`), specify `Days 1–2` access + `Day 3` client approvals upfront (AI crawler policy, cache plugin, Consent Mode v2 banner, canonical host, URL convention), and include a design-team SEO handoff checklist so downstream Scope A–C updates do not overwrite technical fixes.
+- **Plain Severity Labels Across Audit & SOW:** Use `Critical`, `High`, `Mixed`, and `Low` consistently across both the standalone Audit Report and SOW—avoid `P0`/`P1`/`P2` or `"Tier"` labels in client-facing documents.
+
 ---
 
 ## 8. Phase 7: Document Generation & Design Tokens

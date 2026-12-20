@@ -1,0 +1,19 @@
+{
+  "models": [
+    {
+      "provider": "ollama",
+      "apiUrl": "http://127.0.0.1:11434/v1",
+      "apiKey": "",
+      "apiFormat": "openai",
+      "name": "models/ollama/qwen2.5-coder:7b",
+      "allowUnauthorized": false,
+      "externalModelName": "qwen2.5-coder:7b",
+      "rawUrl": false,
+      "displayName": "qwen2.5-coder:7b",
+      "description": "",
+      "enabled": true,
+      "fallbackModels": [],
+      "encrypted": false
+    }
+  ]
+}
