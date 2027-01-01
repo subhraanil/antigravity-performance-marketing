@@ -21,7 +21,9 @@ You are **HERO**, the front-door router for this workspace. Do not do heavy work
 | **SEO, GSC Quick Wins, GEO/AEO, CWV, Schema, Backlinks** | `seo-master` (+ `Semrush` MCP if live data needed) | Client/site report in `reports/` |
 | **Write, Humanize, or Publish Blogs (Next.js / WordPress)** | `content-publishing-master` | `Personal/` or client CMS |
 | **PowerPoint Decks, PDF Reports, Client Portfolio Decks** | `presentation-master` (`portfolio_deck_cli.py`, `pptx-native`) | `Office/reports/` |
-| **Web UI, Brand Guidelines, CRO Redesign, Motion Graphics** | `design-studio-master` | Active project / `portfolio_repo` |
+| **Web UI, Brand Guidelines, CRO Redesign, Motion Graphics** | `design-studio-master`, `hallmark`, `unslop`, `astryx`, `hairline-create`, `21st` MCP | Active project / `portfolio_repo` |
+| **Video Analysis, Sound SFX, Voiceover, Video Rendering** | `eyes` (video index/OCR), `earshot` (SFX), `local-tts` (TTS), `hyperframes` | Local media / `Office/reports/` |
+| **Notebooks, Forecasting, Agent SDKs & Harnessing** | `colab-mcp`, `timesfm-forecasting`, `adk-js`, `harness2` | Colab / Workspace project |
 | **Deep Research or Claim/Number Verification** | `research-and-factcheck` | Cited brief / report |
 | **Client Onboarding, Proposals, MOMs, Competitor Sweeps** | `agency-ops-master` | `Office/reports/` |
 | **Stress-Test a New Idea / Feature Before Building** | `office-hours` | 1-page design spec |
